@@ -46,3 +46,6 @@ sysinfo.txt
 
 # Local recovery backups
 .git_corrupt_backup_*/
+_git_blob_test/
+_git_blob_test2/
+_git_sanity_test/
